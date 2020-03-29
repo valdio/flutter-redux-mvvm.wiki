@@ -22,14 +22,15 @@ The following example is how a Widget is actually connected to a ViewModel and h
 class GalleryScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
+    // 1. Connect to the part of the global state that is managed from `GalleryViewModel`
     return StoreConnector<AppState, GalleryViewModel>(
       converter: (Store<AppState> store) => GalleryViewModel.create(store),
       onInitialBuild: (vm) {
-        // perform actions on initial build of the widget.
+        // 2. perform actions on initial build of the widget.
         vm.loadImagesList();
       },
       builder: (context, vm) {
-        // get data from the ViewModel
+        // 3. get data from the ViewModel
         List<ImageItem> images = vm.galleryImages;
 
         return Scaffold(
