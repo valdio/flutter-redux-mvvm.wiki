@@ -44,3 +44,11 @@ class GalleryScreen extends StatelessWidget {
   }
 }
 ```
+
+### Comments
+There are three key points in the code snippet above:
+1. The Widget is connecting to the part of the redux store managed by the mentioned ViewModel and only data that is available through that ViewModel can be accessed further in the render tree. Or otherwise, we need to connect to other parts of the state further in the tree.
+2. The store connector allows the widget to perform some actions on `onInitialBuild` like for example make a network call to get new data.
+3. We can access the data in the state through the ViewModel. **vm** is an instance of the same ViewModel.
+
+All the exposed data and the available function that this Widget can access must be defined in the ViewModel. More on this check the wiki [VIewMode-structure](https://github.com/valdio/flutter-redux-mvvm/wiki/VIewMode-structure). 
