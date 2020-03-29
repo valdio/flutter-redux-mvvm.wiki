@@ -19,6 +19,7 @@ Here is the general overview of the structure.
 --/models        #Data clases 
 --/redux         #Contains the redux setup.
   --/actions
+  --/models      # redux related models, used to mange data inside the store.
   --/reducers
   --/view_model
 --/template      #Used for styling and UI related data.
