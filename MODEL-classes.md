@@ -39,5 +39,7 @@ It is a basic class at first glance but with some extra "sugar" to it. We are no
 We are utilizing the helper JSON dependencies to do the hard work for us. `json_annotation` defines the annotations used by `json_serializable` to create code for JSON **serialization** and **deserialization**. 
 The standards for writing the toJson and fromJson methods are taken from the `json_serializable` [documentation](https://pub.dev/packages/json_serializable#-example-tab-).
 
+After this is created follow the steps to [generate serializable models](https://github.com/valdio/flutter-redux-mvvm/wiki/Generating-serializable-models). This will create an extra dart file in the project with the missing methods with the name format `ImageItem.g.dart`, in case of our example. 
+
 You can find the rest of the MODELS used in this app in `lib/models/`.
  
