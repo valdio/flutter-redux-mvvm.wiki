@@ -4,6 +4,14 @@ Inside of `/config` create `Api.dart` class and all the networking will be handl
 This is just an example of a general way to manage network requests from a single dart class. 
 When you need to make a network requests just access the instance of this class and call the appropriate method you need. Usually, networking gets messy when working on large apps but in my experience, I've observed that generalizing the way you execute these network requests helps in debugging network errors and an overall cleaner code structure.
 
+How easy is it to use this class? 
+
+```dart
+/// ... THIS EASY!
+Map response = await Api.get('/endpoint');
+```
+
+
 The following piece of code is just a part of [Api.dart](https://github.com/valdio/flutter-redux-mvvm/blob/master/lib/config/Api.dart), so look there for more network methods.
 
 
