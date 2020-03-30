@@ -27,3 +27,25 @@ Here is the general overview of the structure.
 ```
 
 This is pretty much the gist of the setup, but you can definitely tweak it to your needs.
+
+## App styling. The `template`
+As you are probably aware by now, Flutter as a notable verbose way of styling every widget. For this reason, I thought it best to create a `/template` module in the app to store generally used styling classes/methods or widgets that can be imported and used in the entire app. Think of it as a template or theme of the app. 
+
+Main files present: 
+1. `colors.dart`: Sustaining all the colors used in the app, or gradients. 
+2. `spacing.dart`: Might be used to create general spacing widgets for the app, let's say a `SectionPaddingWidget`  that can be reused in the app. Nothing is actually present in the demo app. But so you know what the purpose of this file is.
+3. `typography.dart`: My favorite one! Add here all the text styles used in the app and general utils related to the text typography used to create the UI.
+
+These files are all imported as `part` of the `index.dart` file inside the `template` so all of them can be used as a package or module as so:
+
+```dart
+import 'package:flutter_redux_mvvm/template/index.dart' as template;
+
+/// ... Widget code
+
+Text('some_text': style: template.Typography.defaultText);
+
+```
+
+
+
