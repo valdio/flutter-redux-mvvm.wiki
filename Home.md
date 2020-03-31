@@ -9,5 +9,5 @@ Here you can find all the necessary documentation explaining several crucial par
 * [VIEWs / Flutter Widgets](https://github.com/valdio/flutter-redux-mvvm/wiki/VIEWs---Flutter-Widgets)
 * [Handling network requests](https://github.com/valdio/flutter-redux-mvvm/wiki/Handling-network-requests.)
 * [Navigation between screens](https://github.com/valdio/flutter-redux-mvvm/wiki/Navigation-between-screens.)
-* [VIewMode structure](https://github.com/valdio/flutter-redux-mvvm/wiki/VIewMode-structure)
+* [ViewModel structure](https://github.com/valdio/flutter-redux-mvvm/wiki/ViewModel-structure)
 * [Redux Config and Setup](https://github.com/valdio/flutter-redux-mvvm/wiki/Redux-Config-&-Setup)
