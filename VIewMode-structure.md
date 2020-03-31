@@ -44,4 +44,9 @@ Besides the structure of the class, it's worth mentioning that since we are usin
 
 Furthermore, the example illustrates the use of redux actions that are dispatched in the mapped ViewModel functions. This is the usual/default way we manage the redux store. Actions are dispatched (may contain some data attached to the actions) and these actions are intercepted from each corresponding reducers which in return will update the redux store. More about this on the [redux config wiki](https://github.com/valdio/flutter-redux-mvvm/wiki/Redux-Config-&-Setup).
 
-So it's obvious that the ViewModel needs a reference to the redux store for both to get data from it and to dispatch actions to modify the store. That's why: `factory SettingsViewModel.create(Store<AppState> store)`!
+So it's obvious that the ViewModel needs a reference to the redux store for both to get data from it and to dispatch actions to modify the store. That's why: 
+```dart 
+factory SettingsViewModel.create(Store<AppState> store){
+  /// ...
+}
+```
