@@ -20,7 +20,7 @@ This explains two of four folders of the following structure. But that is not en
 Having this kind of setup for all the data management ensures that all the business logic and data management is encapsulated inside this module. Due to this encapsulation, if for some reason we want to change the logic or replace redux, all that's needed is to re-write only this module. The VIEW layer will be unaffected. 
 
 ### The `config.dart`
-It contains the global configuration of the store and this is where any extra middlewares are applied to the store to extend its capabilities. One example is the persistence traits that are applied to the store so the app can save its state between different sessions.
+It contains the [global configuration](https://github.com/valdio/flutter-redux-mvvm/blob/master/lib/redux/config.dart) of the store and this is where any extra middlewares are applied to the store to extend its capabilities. One example is the persistence traits that are applied to the store so the app can save its state between different sessions.
 
 After all the setup is in place the store is initialized in the `main` method of the app. That's all the setup needed for the app to have redux. Now everything is handled through the ViewModels and the store is not exposed to the VIEW layer.
 
