@@ -21,7 +21,7 @@ Here is the general overview of the structure.
   --/actions
   --/models      # redux related models, used to mange data inside the store.
   --/reducers
-  --/view_model
+  --/view_models
 --/template      #Used for styling and UI related data.
 --/utils         #To store helper functions/utils (e.g. dateUtils)
 ```
