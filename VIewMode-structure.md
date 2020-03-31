@@ -40,6 +40,8 @@ class SettingsViewModel {
 }
 ```
 
-Besides the structure of the class, it's worth mentioning that since we are using redux, the data variables declared in this class are mapped to specific parts of the redux state. You can also apply any kind of filtering logic here and expose filtered data for example. This reduces the need for data manipulation at the VIEW layer.
+Besides the structure of the class, it's worth mentioning that since we are using redux, the data variables declared in this class are mapped to specific parts of the redux store. You can also apply any kind of filtering logic here and expose filtered data for example. This reduces the need for data manipulation at the VIEW layer.
 
-Furthermore, the example illustrates the use of redux actions that are dispatched in the mapped ViewModel functions. This is the usual/default way we manage the redux store. Actions are dispatched (may contain some data attached to the actions) and these actions are intercepted from each corresponding reducers which in return will update the redux store. More abot this on the [redux config wiki](https://github.com/valdio/flutter-redux-mvvm/wiki/Redux-Config-&-Setup).
+Furthermore, the example illustrates the use of redux actions that are dispatched in the mapped ViewModel functions. This is the usual/default way we manage the redux store. Actions are dispatched (may contain some data attached to the actions) and these actions are intercepted from each corresponding reducers which in return will update the redux store. More about this on the [redux config wiki](https://github.com/valdio/flutter-redux-mvvm/wiki/Redux-Config-&-Setup).
+
+So it's obvious that the ViewModel needs a reference to the redux store for both to get data from it and to dispatch actions to modify the store. That's why: `factory SettingsViewModel.create(Store<AppState> store)`!
