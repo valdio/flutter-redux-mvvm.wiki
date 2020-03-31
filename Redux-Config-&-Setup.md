@@ -31,3 +31,16 @@ void main() async {
   runApp(StoreProvider<AppState>(store: store, child: App()));
 }
 ```
+
+### Actions
+
+Actions are pretty simple structures that describe each single unit operation of the app. To follow a modular structure for all the actions in the app, I've created the `index.dart` file that combines all of them into one single module. Apart from that, every action is pretty simple. Here is an example: 
+
+```dart
+class GalleryImagesListAction {
+  final List<ImageItem> items;
+  GalleryImagesListAction(this.items);
+}
+```
+
+The class of the action also specifies the TYPE of the action. Therefore there is no need to create uniques string types like they are usually implemented in JavaScript projects. In dart is simple the action type is `GalleryImagesListAction` (class name) and action data is whatever is passed in the class constructor. 
