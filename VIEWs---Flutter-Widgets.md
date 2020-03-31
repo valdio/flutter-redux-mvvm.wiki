@@ -51,4 +51,4 @@ There are three key points in the code snippet above:
 2. The store connector allows the widget to perform some actions on `onInitialBuild` like for example make a network call to get new data.
 3. We can access the data in the state through the ViewModel. **vm** is an instance of the same ViewModel.
 
-All the exposed data and the available function that this Widget can access must be defined in the ViewModel. More on this check the wiki [VIewMode-structure](https://github.com/valdio/flutter-redux-mvvm/wiki/VIewMode-structure). 
+All the exposed data and the available function that this Widget can access must be defined in the ViewModel. More on this check the wiki [ViewModel-structure](https://github.com/valdio/flutter-redux-mvvm/wiki/ViewModel-structure). 
